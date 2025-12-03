@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<movies>
+    <movie>
+        <title>Inception</title>
+        <profit>$829.9 million</profit>
+        <genre>Sci-Fi, Thriller</genre>
+        <releaseDate>2010-07-16</releaseDate>
+        <platform>HBO Max</platform>
+    </movie>
+    <movie>
+        <title>The Social Network</title>
+        <profit>$224.9 million</profit>
+        <genre>Biographical, Drama</genre>
+        <releaseDate>2010-10-01</releaseDate>
+        <platform>Netflix</platform>
+    </movie>
+    <movie>
+        <title>Dune: Part Two</title>
+        <profit>$711.8 million</profit>
+        <genre>Sci-Fi, Adventure</genre>
+        <releaseDate>2024-03-01</releaseDate>
+        <platform>Amazon Prime Video</platform>
+    </movie>
+    <movie>
+        <title>Everything Everywhere All at Once</title>
+        <profit>$143.4 million</profit>
+        <genre>Action, Adventure, Comedy</genre>
+        <releaseDate>2022-03-25</releaseDate>
+        <platform>Hulu</platform>
+    </movie>
+</movies>
